@@ -2,7 +2,7 @@
 
 Implementación en C bajo Linux embebido de los subsistemas de tracción, percepción sensorial y control en lazo cerrado para un robot móvil diferencial. Proyecto desarrollado en la asignatura de Robótica (Ingeniería de Computadores, UCM).
 
-![[/p3_integracion_robot/botanica.jpg]]
+![BOT_anica](/p3_integracion_robot/botanica.jpg)
 
 ---
 
